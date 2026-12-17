@@ -1,0 +1,4 @@
+data/
+data_docker/
+__pycache__/
+progress.md

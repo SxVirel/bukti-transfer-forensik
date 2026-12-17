@@ -1,0 +1,6 @@
+data/
+data_docker/
+results/
+results_docker/
+__pycache__/
+*.md
